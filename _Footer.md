@@ -1,1 +1,1 @@
-Paul Medina will be working on OKR 1 and the stipulation about the security of it
+We will be creating a cybersecurity Start up that will be working with companies to prioritize the security of the customers and their information
