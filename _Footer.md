@@ -1,0 +1,1 @@
+Paul Medina will be working on OKR 1 and the stipulation about the security of it
