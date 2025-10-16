@@ -1,0 +1,1 @@
+Dennis Escobar will be working on OKR2 which will focus on protecting the customer informaiton the ethics that the start up has at the moment of manipulating the information and with this taking care of the policies and how customers will be informed at all time
