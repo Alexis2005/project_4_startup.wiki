@@ -1,1 +1,0 @@
-Paul Medina will be working on the OKR 1 and how to address to the customers and support them, having in mind their protection at all cost
